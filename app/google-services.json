@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "433219822234",
+    "firebase_url": "https://post8-d8ddb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8-d8ddb",
+    "storage_bucket": "post8-d8ddb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433219822234:android:17a7bc6e1ea76d7ef8b523",
+        "android_client_info": {
+          "package_name": "com.rifai410.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzlbOC_17X9YfY9utxosMy8t1w8XJ-Z5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

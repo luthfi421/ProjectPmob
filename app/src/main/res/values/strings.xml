@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">post8</string>
+    <string name="task_deadline_placeholder" />
+    <string name="delete_task_button_description" />
+    <string name="task_description_placeholder" />
+    <string name="task_title_placeholder" />
+</resources>
